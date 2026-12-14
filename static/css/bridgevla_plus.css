@@ -301,6 +301,16 @@ h4 { font-family: var(--font-sans); font-weight: 600; color: var(--ink); line-he
 .authors a:hover { color: var(--accent-ink); border-bottom-color: var(--accent); }
 .authors .author { margin: 0 .5rem; white-space: nowrap; }
 .authors sup { color: var(--ink-faint); font-size: .68em; }
+/* Equal-contribution mark: lifted out of the faint footnote size so it reads at
+   a glance. line-height: 0 keeps the taller glyph from pushing the rows apart. */
+.authors .eq-star, .author-notes .eq-star {
+  font-size: 1.7em;
+  font-weight: 600;
+  line-height: 0;
+  vertical-align: -0.32em;
+  color: var(--ink);
+}
+.author-notes .eq-star { font-size: 1.35em; vertical-align: -0.2em; margin-right: .05em; }
 .author-notes, .affiliations {
   font-size: .93rem;
   color: var(--ink-soft);
